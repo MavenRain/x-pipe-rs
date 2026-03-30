@@ -1,0 +1,22 @@
+[package]
+name = "x-pipe-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Composable recommendation/feed pipeline framework built on comp-cat-rs"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/MavenRain/x-pipe-rs"
+readme = "README.md"
+keywords = ["pipeline", "recommendation", "effects", "category-theory", "functional"]
+categories = ["algorithms", "rust-patterns"]
+
+[dependencies]
+comp-cat-rs = "0.5"
+
+[dev-dependencies]
+proptest = "1"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = "warn"
+needless_pass_by_value = "warn"
+manual_map = "warn"
